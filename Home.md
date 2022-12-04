@@ -5,8 +5,8 @@ Welcome to the Wilson-s-repository wiki!
 ## ***一、背景介绍***
 
 空洞骑士的故事发生在一个名为==Hallownest==（圣巢）的虚构地下虫子王国，该王国正处于被一个被称为==The Radiance==(辐光）神圣生物摧毁的边缘。辐辉试图通过感染万圣巢公民来腐蚀王国，摧毁他们的思想并改变他们的意志，导致他们攻击未感染的虫子，他们肆无忌惮地行事，延续着他们前世的常见日常生活，例如作为守卫在泪之城周围游行，并会攻击他们看到的任何未感染者。《空洞骑士》的故事始于主人公骑士，一个特殊的==容器==，在被心灵感应召唤后突然来==Dirtmouth==(德特茅斯）。这位神秘的无名骑士通过揭开被遗忘的王国最黑暗的秘密开始了他的穿越==圣巢==的旅程，并试图将王国从即将到来的厄运中拯救出来。
+![hallownest_map_hollow_knight_wiki](https://user-images.githubusercontent.com/119725256/205500359-3c984cda-5a59-4c7d-9f45-950fa39359ba.jpg)
 
-![hallownest_map_hollow_knight_wiki](C:\Users\瘾染\OneDrive\图片\Hollow photo\hallownest_map_hollow_knight_wiki.jpg)
 
 ------
 
@@ -16,31 +16,36 @@ Welcome to the Wilson-s-repository wiki!
 
 ##### 1.商贩（提供服务或者商品）
 
-![屏幕截图_20221204_174206](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_174206.png)
+![屏幕截图_20221204_174206](https://user-images.githubusercontent.com/119725256/205500387-16c05101-6ef2-4595-8b20-824d4d7574b1.png)
+
 
 
 
 ##### 2.骨钉大师（骨钉大师的骨钉技艺出神入化，愿意将知识传给下一代的学徒）
 
-![屏幕截图_20221204_174335](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_174335.png)
+![屏幕截图_20221204_174335](https://user-images.githubusercontent.com/119725256/205500403-158a1de3-6cad-4e52-b8b3-5bf4ce318c84.png)
+
 
 
 
 ##### 3.漫游者（这些 NPC 会在圣巢各处漫游，可以在不同的地方遇到他们）
 
-![屏幕截图_20221204_174427](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_174427.png)
+
+![屏幕截图_20221204_174427](https://user-images.githubusercontent.com/119725256/205500408-26d8c851-26c3-49cf-8333-1e127e80c841.png)
 
 
 
 ##### 4.任务NPC(这些 NPC 需要小骑士寻找他们，或是给小骑士一些任务)
 
-![屏幕截图_20221204_174528](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_174528.png)
+
+![屏幕截图_20221204_174528](https://user-images.githubusercontent.com/119725256/205500415-c6cb0bc9-545f-44d6-88c0-0ce01d49e98b.png)
 
 
 
 ##### 5.额外人物
 
-![屏幕截图_20221204_175146](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_175146.png)
+![屏幕截图_20221204_175146](https://user-images.githubusercontent.com/119725256/205500430-9d56cfd2-a509-42eb-9e8c-ebe7dcf184db.png)
+
 
 ------
 
@@ -48,9 +53,10 @@ Welcome to the Wilson-s-repository wiki!
 
 
 
+
 ###### 介绍完以上角色，接下来就是主角小骑士
 
-![1.md](C:\Users\瘾染\OneDrive\图片\Hollow photo\1.md.webp)
+
 
 小骑士是一个被抛弃的[[容器](https://hkss.huijiwiki.com/wiki/%E5%AE%B9%E5%99%A8)](https://hkss.huijiwiki.com/wiki/容器)。它是[[苍白之王](https://hkss.huijiwiki.com/wiki/%E8%8B%8D%E7%99%BD%E4%B9%8B%E7%8E%8B)](https://hkss.huijiwiki.com/wiki/苍白之王)与[[白色夫人](https://hkss.huijiwiki.com/wiki/%E7%99%BD%E8%89%B2%E5%A4%AB%E4%BA%BA)](https://hkss.huijiwiki.com/wiki/白色夫人)结合的产物之一，诞生于[[深渊](https://hkss.huijiwiki.com/wiki/%E6%B7%B1%E6%B8%8A)](https://hkss.huijiwiki.com/wiki/深渊)，外壳内部盛有[[虚空](https://hkss.huijiwiki.com/wiki/%E8%99%9A%E7%A9%BA)](https://hkss.huijiwiki.com/wiki/虚空)。[[大黄蜂](https://hkss.huijiwiki.com/wiki/%E5%A4%A7%E9%BB%84%E8%9C%82)](https://hkss.huijiwiki.com/wiki/大黄蜂)与小骑士同父异母，是它的雌性同胞。小骑士与其他[[容器](https://hkss.huijiwiki.com/wiki/%E5%AE%B9%E5%99%A8)](https://hkss.huijiwiki.com/wiki/容器)同胞一样没有性别。
 
@@ -62,7 +68,8 @@ Welcome to the Wilson-s-repository wiki!
 
 
 
-## *三、阵容（群体）*![屏幕截图_20221204_175933](C:\Users\瘾染\OneDrive\图片\屏幕快照\屏幕截图_20221204_175933.png)
+## *三、阵容（群体）*
+![屏幕截图_20221204_175933](https://user-images.githubusercontent.com/119725256/205500468-516cf483-150e-4fa0-b8e0-e05cf8c61431.png)
 
 
 
@@ -72,7 +79,8 @@ Welcome to the Wilson-s-repository wiki!
 
 击败普通[[敌人](https://hkss.huijiwiki.com/wiki/%E6%95%8C%E4%BA%BA_(%E7%A9%BA%E6%B4%9E%E9%AA%91%E5%A3%AB))](https://hkss.huijiwiki.com/wiki/敌人_(空洞骑士))会掉落[[吉欧](https://hkss.huijiwiki.com/wiki/%E5%90%89%E6%AC%A7)](https://hkss.huijiwiki.com/wiki/吉欧)——一种能用来在商贩处购买物品的货币。若被杀死，小骑士就会在上一次在[[长椅](https://hkss.huijiwiki.com/wiki/%E9%95%BF%E6%A4%85_(%E7%A9%BA%E6%B4%9E%E9%AA%91%E5%A3%AB))](https://hkss.huijiwiki.com/wiki/长椅_(空洞骑士))上休息与存档的地方复活，并丢失全部吉欧。必须捡尸，回到死亡地点附近，击败像鬼魂一样的小骑士的[[暗影](https://hkss.huijiwiki.com/wiki/%E6%9A%97%E5%BD%B1)](https://hkss.huijiwiki.com/wiki/暗影)才能回复丢失的货币。通过攻击敌人还能获得[[灵魂](https://hkss.huijiwiki.com/wiki/%E7%81%B5%E9%AD%82)](https://hkss.huijiwiki.com/wiki/灵魂)，小骑士能通过使用一定灵魂回复已损失的血量，或是使用多种[[法术](https://hkss.huijiwiki.com/wiki/%E6%B3%95%E6%9C%AF)](https://hkss.huijiwiki.com/wiki/法术)技能。在各处的温泉或长椅休息都能回复血量。
 
-![3.md](C:\Users\瘾染\OneDrive\图片\Hollow photo\3.md.jpg)
+
+![3 md](https://user-images.githubusercontent.com/119725256/205500521-755b3f7d-3412-4b46-9e15-0312d634e22a.jpg)
 
 
 
@@ -86,4 +94,4 @@ Welcome to the Wilson-s-repository wiki!
 
 2022年9月，《空洞骑士：丝之歌》发布新截图，2023年6月前推出。
 
-![4.md](C:\Users\瘾染\OneDrive\图片\Hollow photo\4.md.jpg)
+![4 md](https://user-images.githubusercontent.com/119725256/205500583-c582f469-12e2-49a1-8794-41c3d6195c7b.jpg)
